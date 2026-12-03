@@ -19,7 +19,7 @@ module OJElectronics
       @regulation_mode = REGULATION_MODES[json["RegulationMode"] - 1]
     end
 
-    def set_point_temperature=(value) # rubocop:disable Naming/AccessorMethodName
+    def set_point_temperature=(value)
       @client.api.post("thermostat?sessionid=#{@client.session_id}&serialnumber=#{serial_number}",
                        RegulationMode: 3,
                        VacationEnabled: false,

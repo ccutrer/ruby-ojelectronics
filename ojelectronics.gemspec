@@ -19,16 +19,10 @@ Gem::Specification.new do |s|
   s.executables = Dir["exe/*"].map { |f| File.basename(f) }
   s.files = Dir["{exe,lib}/**/*"]
 
-  s.required_ruby_version = ">= 2.5"
+  s.required_ruby_version = ">= 3.3"
 
-  s.add_dependency "activesupport", "~> 7.0"
-  s.add_dependency "faraday_middleware", "~> 1.1"
+  s.add_dependency "activesupport", "~> 8.1.4"
+  s.add_dependency "faraday-net_http_persistent", "~> 2.3"
+  s.add_dependency "faraday-retry", "~> 2.4"
   s.add_dependency "homie-mqtt", "~> 1.6"
-  s.add_dependency "net-http-persistent", "~> 4.0"
-
-  s.add_development_dependency "byebug", "~> 9.0"
-  s.add_development_dependency "rake", "~> 13.0"
-  s.add_development_dependency "rubocop", "~> 1.23"
-  s.add_development_dependency "rubocop-performance", "~> 1.12"
-  s.add_development_dependency "rubocop-rake", "~> 0.6"
 end

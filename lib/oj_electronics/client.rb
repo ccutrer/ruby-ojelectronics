@@ -2,7 +2,8 @@
 
 require "active_support"
 require "active_support/core_ext/enumerable"
-require "faraday_middleware"
+require "faraday/net_http_persistent"
+require "faraday/retry"
 
 module OJElectronics
   class Client
